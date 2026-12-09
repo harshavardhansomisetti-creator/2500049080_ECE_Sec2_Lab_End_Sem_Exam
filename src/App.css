@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+}
+
+.container {
+  width: 500px;
+  margin: 120px auto;
+  padding: 35px;
+  text-align: center;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 26px;
+  box-shadow: 0 20px 60px rgba(255, 255, 255, 0.06);
+}
+
+h1 {
+  color: #fff;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 30px;
+}
+
+.student-card {
+  padding: 25px;
+  text-align: left;
+  background: #000;
+  border: 1px solid #333;
+  border-radius: 19px;
+  transition: 0.3s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-3px);
+  border-color: #777;
+}
+
+.student-card h2 {
+  color: #fff;
+  text-align: center;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.student-card p {
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 17px;
+  padding: 13px 15px;
+  background: #151515;
+  border: 1px solid #333;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.student-card p:last-child {
+  margin-bottom: 0;
+}
+
+.student-card strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (max-width: 550px) {
+  .container {
+    width: 95%;
+    margin: 70px auto;
+    padding: 22px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .student-card {
+    padding: 18px;
+  }
+}
